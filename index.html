@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yan Gabriel Reis - Novo Single</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="nav-left">
+            <ul>
+                <li><a href="#single">Single</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="single" class="hero-section">
+            <div class="container">
+                <img src="assets/single-cover.png" alt="Capa do Single" class="cover">
+                <h1>Are You Really Scared of Death?</h1>
+                <p>Ouça agora o novo single!</p>
+                <button id="listenBtn">Ouvir Agora</button>
+            </div>
+        </section>
+
+        <section id="beneficios" class="content-section">
+            <h2>Por que entrar para o Newsletter?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>Conteúdo Exclusivo</h3>
+                    <p>Você receberá photoshoots do artista e acesso a materiais exclusivos.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Pioneirismo na Comunidade</h3>
+                    <p>Seja um dos primeiros fãs de carteirinha deste artista do punk nacional.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Shows e Eventos</h3>
+                    <p>Assinantes do newsletter terão acesso antecipado a ingressos e informações sobre shows.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="content-section">
+            <h2>O que os fãs dizem</h2>
+            <div class="testimonials-container">
+                <div class="testimonial">
+                    <blockquote>"Esse piá é dos bão"</blockquote>
+                    <cite>- Leo Caparica, Curitiba</cite>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"Manda muito papo reto nas letras."</blockquote>
+                    <cite>- Iuri Pedroso, Guarapuava</cite>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="content-section">
+            <h2>Entre para a newsletter!</h2>
+            <p>Receba novidades em primeira mão diretamente no seu e-mail.</p>
+            <form id="fan-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seu-email@exemplo.com" required>
+                </div>
+                <button type="submit" class="form-btn">Enviar</button>
+                <div id="form-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Yan Gabriel Reis.</p>
+    </footer>
+
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-label">Conheça o Artista</div>
+        <div class="sidebar-content">
+            <img src="assets/yan.png" alt="Yan Gabriel Reis" class="sidebar-img">
+            <h2>Yan Gabriel Reis</h2>
+            <p>20 anos<br>Nascido em Telêmaco Borba</p><br><p>LEVANDO O PUNK PARA O MUNDO</p>
+            <div class="sidebar-inspirations">
+                <span class="sidebar-insp-title">Inspirações:</span>
+                <div class="sidebar-albums">
+                    <div class="sidebar-album">
+                        <img src="assets/phoenix.jpg" alt="Wolfgang Amadeus Phoenix" class="sidebar-album-img">
+                        <span>Wolfgang Amadeus Phoenix<br><small>Phoenix</small></span>
+                    </div>
+                    <div class="sidebar-album">
+                        <img src="assets/vessel.jpeg" alt="Vessel" class="sidebar-album-img">
+                        <span>Vessel<br><small>twenty one pilots</small></span>
+                    </div>
+                    <div class="sidebar-album">
+                        <img src="assets/okcomputer.jpeg" alt="OK Computer" class="sidebar-album-img">
+                        <span>OK Computer<br><small>Radiohead</small></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
